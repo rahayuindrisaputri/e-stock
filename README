@@ -1,0 +1,78 @@
+# E-STOCK
+## Sistem Informasi Pengendalian Stok Barang Jadi Berbasis Web
+
+E-STOCK merupakan sistem informasi berbasis web yang digunakan untuk mengelola data stok barang jadi pada gudang PT. Jayakurniawan Makmur Sentosa. Sistem ini dirancang untuk membantu proses pengelolaan barang masuk, barang keluar, monitoring stok, serta pembuatan laporan secara cepat dan terkomputerisasi.
+
+---
+
+# Fitur Sistem
+
+## Authentication
+- Login Admin
+- Register User
+- Logout Session
+
+## Dashboard
+- Statistik Total Barang
+- Statistik Barang Masuk
+- Statistik Barang Keluar
+- Statistik Supplier
+- Grafik Stok Barang
+
+## Master Data
+- CRUD Data Barang
+- CRUD Supplier
+- CRUD Customer
+- Upload Foto Barang
+- Search Data Barang
+
+## Transaksi
+- Barang Masuk
+- Barang Keluar
+- Update Stok Otomatis
+
+## Laporan
+- Laporan Barang
+- Laporan Barang Masuk
+- Laporan Barang Keluar
+- Export PDF
+
+---
+
+# Teknologi Yang Digunakan
+
+- PHP Native
+- MySQL
+- Bootstrap 5
+- Font Awesome
+- Chart.js
+- DomPDF
+- XAMPP
+
+---
+
+# Struktur Folder
+
+```bash
+estock/
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── img/
+│   └── upload/
+│
+├── barang/
+├── supplier/
+├── customer/
+├── transaksi/
+├── laporan/
+├── vendor/
+│
+├── koneksi.php
+├── dashboard.php
+├── login.php
+├── register.php
+├── logout.php
+├── index.php
+└── estock.sql
